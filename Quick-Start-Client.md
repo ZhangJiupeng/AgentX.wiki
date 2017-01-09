@@ -38,5 +38,5 @@ Get the [latest version](/ZhangJiupeng/AgentX/releases)
     "process": ["encrypt"]
   }
 ```
-1. Unzip the file, modify the config.json in your root path, such as shadowsocks, you can directly modify the `serverHost` to your server's ip、`serverPort` for your server's port，and specify the `encryption` and `password`, for other configuration options, see [Quick Configuration Template] (/)
+1. Unzip the file, modify the config.json in your root path, such as shadowsocks, you can directly modify the `serverHost` to your server's ip、`serverPort` for your server's port，and specify the `encryption` and `password`, for other configuration options, see [Quick Configuration Templates] (https://github.com/ZhangJiupeng/AgentX/wiki/Configuration-Client#quick-configuration-templates)
 2. Double-click the .exe file in the root directory (if the current version does not have the .exe file, please run the .bat file), then the browser pops up the AgentX console, indicating that the program starts successfully! (If the user cannot access the Internet, check your configuration again if is consistent with the server-side program)
