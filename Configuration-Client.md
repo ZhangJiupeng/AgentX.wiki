@@ -1,12 +1,12 @@
 ## Configuration List
 | Item | Description | Default | Example |
 |---|---|---|---|
-| localHost | Localhost | 0.0.0.0 | "localHost": "0.0.0.0" |
-| localPort | Local port | 1080 | "localPort": 1080 |
-| mode | Program running mode, divided into agentx mode and local socks5 mode. The socks5 mode able to run independently | agentx | "mode": "agentx" |
-| serverHost | Server address | 0.0.0.0 | 123.123.123.123 |
-| serverPort | Server port pool, at least one, the program will randomly select a port to connect at a time | [9999] | "serverPort": [21, 22, 23] |
-| protocol | Client and server agreement used by the agreement, currently only provide 'shadowsocks' and 'fakedhttp' | shadowsocks | "protocol": "fakedhttp" |
+| localHost | localhost | 0.0.0.0 | "localHost": "0.0.0.0" |
+| localPort | local port | 1080 | "localPort": 1080 |
+| mode | program running mode, divided into agentx mode and local socks5 mode. The socks5 mode able to run independently | agentx | "mode": "agentx" |
+| serverHost | cerver address | 0.0.0.0 | 123.123.123.123 |
+| serverPort | server port pool, at least one, the program will randomly select a port to connect at a time | [9999] | "serverPort": [21, 22, 23] |
+| protocol | client and server agreement used by this item, currently only provide 'shadowsocks' and 'fakedhttp' | shadowsocks | "protocol": "fakedhttp" |
 | encryption | the algorithm name for encryption: aes-256-cfb、aes-192-cfb、aes-128-cfb、aes-256-ofb、aes-192-ofb、aes-128-ofb、bf-cfb | aes-256-cfb | "encryption": "aes-256-cfb" |
 | password | your password for encryption, keep secret | my_password | "password": "YuhJskF1128" |
 | process | the data processing procedures (execute from left to right, some processes might reduce the corresponding speed, so fill in as much as possible not more than 3): compress、encrypt、raw、zero-padding and random-padding | encrypt | "process": ["compress", "encrypt"] |
