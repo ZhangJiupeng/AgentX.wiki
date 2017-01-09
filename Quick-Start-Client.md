@@ -24,7 +24,7 @@ Get the [latest version](/ZhangJiupeng/AgentX/releases)
 
 ![](https://camo.githubusercontent.com/63560b93c82c1054d3b711d540cb4c268e989d17/68747470733a2f2f7a68616e676a697570656e672e636f6d2f74656d702f6167656e74782f392e6a7067)
 
-###③ Configure and run
+###③ Configure and Run
 ```json
   {
     "localHost": "0.0.0.0",
