@@ -11,7 +11,7 @@
 | password | your password for encryption, keep secret | my_password | "password": "YuhJskF1128" |
 | process | the data processing procedures (execute from left to right, some processes might reduce the corresponding speed, so fill in as much as possible not more than 3): compress、encrypt、raw、zero-padding and random-padding | encrypt | "process": ["compress", "encrypt"] |
 
-## Quick Configure Templates
+## Quick Configuration Templates
 ####The following is a pre-configured config.json template, copy and cover the text directly to the original configuration file: 
 Local Socks5 Proxy (no server required)
 ```json
