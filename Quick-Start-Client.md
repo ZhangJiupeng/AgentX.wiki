@@ -40,5 +40,5 @@ Get the [latest version](/ZhangJiupeng/AgentX/releases)
 2. 
    * Start Once: Double-click the `console.bat` in the root directory, then the browser pops up the AgentX console, indicating that the program starts successfully! (If the user cannot access the Internet, check your configuration again if is consistent with the server-side program)
    * Start in Windows Service: execute `install.bat` to install first, then execute the `agentx.exe` and click the `start` button to start, `stop` button to stop, execute `remove.bat` to fully uninstall.
-   * View traffic statistics, use your browser and visit `http://console.agentx.cc` to access.
+   * View traffic statistics, use your browser and visit <http://console.agentx.cc> to access.
 3. Any questions, by creating [issue](https://github.com/ZhangJiupeng/AgentX/issues/new) or emailing to <zhang_jiupeng@126.com> for further contacts, your star is my motivation to continue to update this repo!
