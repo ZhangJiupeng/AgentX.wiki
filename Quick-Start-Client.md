@@ -23,20 +23,9 @@ Get the [latest version](/ZhangJiupeng/AgentX/releases)
 2. Click Settings and see <http://proxysection.blogspot.com/2015/02/how-to-use-socks-5-proxy-with-firefox.html>
 
 ###③ Configure and Run
-```json
-  {
-    "localHost": "0.0.0.0",
-    "localPort": 1080,
-    "mode": "agentx",
-    "serverHost": "0.0.0.0",
-    "serverPort": [9999],
-    "protocol": "shadowsocks",
-    "encryption": "aes-256-cfb",
-    "password": "my_password",
-    "process": ["encrypt"]
-  }
-```
-1. Unzip the file, modify the config.json in your root path, such as shadowsocks, you can directly modify the `serverHost` to your server's ip、`serverPort` for your server's port，and specify the `encryption` and `password`, for other configuration options, see [Quick Configuration Templates] (https://github.com/ZhangJiupeng/AgentX/wiki/Configuration-Client#quick-configuration-templates)
+![](http://7xp1jv.com1.z0.glb.clouddn.com/agentx-client-setup.gif)
+
+1. Unzip the file, modify the config.json in your root path, such as shadowsocks, you can directly modify the `serverHost` to your server's ip, `serverPort` for your server's port, and specify the `encryption` and `password`, for other configuration options, see [Quick Configuration Templates] (https://github.com/ZhangJiupeng/AgentX/wiki/Configuration-Client#quick-configuration-templates)
 2. 
    * Start Once: Double-click the `console.bat` in the root directory, then the browser pops up the AgentX console, indicating that the program starts successfully! (If the user cannot access the Internet, check your configuration again if is consistent with the server-side program)
    * Start in Windows Service: execute `install.bat` to install first, then execute the `agentx.exe` and click the `start` button to start, `stop` button to stop, execute `remove.bat` to fully uninstall.
