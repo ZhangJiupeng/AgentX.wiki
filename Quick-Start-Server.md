@@ -1,7 +1,7 @@
 #Server in Linux
 -------
 ###Requirements
-JDK-1.8 [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+Java 6+ [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 Ubuntu/Debian:
 ```
