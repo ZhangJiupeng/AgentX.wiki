@@ -1,7 +1,7 @@
 #Client in Windows
 -------
 ###Requirements
-* Java 6+ [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* Java Runtime Environment 1.7+ [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * Web browser (Firefox comes with socks5 support, Chromer we recommend you installing [SwitchyOmega](https://switchyomega.com/))
 
 ###① Download
