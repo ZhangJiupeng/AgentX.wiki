@@ -23,7 +23,7 @@ Get the [latest version](/ZhangJiupeng/AgentX/releases)
 2. Click Settings and see <http://proxysection.blogspot.com/2015/02/how-to-use-socks-5-proxy-with-firefox.html>
 
 ###③ Configure and Run
-![](http://7xp1jv.com1.z0.glb.clouddn.com/agentx-client-setup.gif)
+[![GIF](http://7xp1jv.com1.z0.glb.clouddn.com/agentx-client-setup.gif)](http://7xp1jv.com1.z0.glb.clouddn.com/agentx-client-setup.gif)
 
 1. Unzip the file, modify the config.json in your root path, such as shadowsocks, you can directly modify the `serverHost` to your server's ip, `serverPort` for your server's port, and specify the `encryption` and `password`, for other configuration options, see [Quick Configuration Templates] (https://github.com/ZhangJiupeng/AgentX/wiki/Configuration-Client#quick-configuration-templates)
 2. 
