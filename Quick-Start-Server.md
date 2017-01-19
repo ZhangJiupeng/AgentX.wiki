@@ -13,9 +13,19 @@ yum install jdk-8u25-linux-x64.rpm
 ```
 ###① Download
 
-Get the [latest version](/ZhangJiupeng/AgentX/releases)
+Get the [latest version](/ZhangJiupeng/AgentX/releases) from you browser.
+
+Or by command line:
+```
+wget https://github.com/ZhangJiupeng/AgentX/releases/download/v1.2/agentx-server-1.2-beta.tar.gz
+```
+or
+```
+wget https://zhangjiupeng.com/agentx/agentx-server-1.2-beta.tar.gz
+```
 
 ###② Configure and Run
+![](http://7xp1jv.com1.z0.glb.clouddn.com/agentx-server-setup.gif)
 ```json
   {
     "host": "0.0.0.0",
