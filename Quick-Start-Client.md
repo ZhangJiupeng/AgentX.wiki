@@ -10,10 +10,10 @@ Get the [latest version](/ZhangJiupeng/AgentX/releases)
 
 ###② Prepare for your browser
 #### **Chrome (Download and install SwitchyOmega first)**
-1. Click the SwitchyOmega button and then click on 'option' to enter the configuration page
-2. Create a new profile -> Proxy
-3. Set the mode as Socks5, proxy server 127.0.0.1, port 1080
-4. If AutoProxy, is needed, go ahead for the new automatic switching mode, [Details](https://switchyomega.com/settings.html)
+1. Click the SwitchyOmega button and then click on `option` to enter the configuration page
+2. Click `import/export`
+3. Type `https://zhangjiupeng.com/agentx/OmegaOptions.bak` in the `recovery` text area
+4. Click `recovery` to finish configuration and select `auto switch` to start the service, [Details](https://switchyomega.com/settings.html)
 
 
 #### **Firefox**
