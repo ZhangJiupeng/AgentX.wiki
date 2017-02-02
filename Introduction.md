@@ -1,4 +1,4 @@
-**Do not easily trust any part of the communication, to ensure the absolute security, please let everything in your control.**
+**"Do not easily trust any part of the communication, to ensure the absolute security, please let everything in your control."**
 
 ## What is AgentX
 **AgentX** is a [Socks5](https://www.ietf.org/rfc/rfc1928.txt) proxy based on [Netty](http://netty.io/), which can be used to pass the [GFW](https://en.wikipedia.org/wiki/Great_Firewall), support encryption, obfuscation, compression and masquerading in data transmission (allowing flexible configuration of multiple data processes), compatible with [Shadowsocks](https://shadowsocks.org/). It supports traffic monitoring and reserved custom protocol development interface (Note: This project is not the implementation of RFC2741)
