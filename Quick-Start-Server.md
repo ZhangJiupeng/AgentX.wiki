@@ -1,6 +1,6 @@
-#Server in Linux
+# Server in Linux
 -------
-###Requirements
+### Requirements
 Java Runtime Environment 1.7+ [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 Ubuntu/Debian:
@@ -11,7 +11,7 @@ CentOS:
 ```
 yum install jdk-8u25-linux-x64.rpm
 ```
-###① Download
+### ① Download
 
 Get the [latest version](/ZhangJiupeng/AgentX/releases) from you browser.
 
@@ -24,7 +24,7 @@ or
 wget https://zhangjiupeng.com/agentx/agentx-server-1.2-beta.tar.gz
 ```
 
-###② Configure and Run
+### ② Configure and Run
 ![](http://7xp1jv.com1.z0.glb.clouddn.com/agentx-server-setup.gif)
 ```json
   {
