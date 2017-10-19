@@ -17,11 +17,11 @@ Get the [latest version](/ZhangJiupeng/AgentX/releases) from you browser.
 
 Or by command line:
 ```
-wget https://github.com/ZhangJiupeng/AgentX/releases/download/v1.2/agentx-server-1.2-beta.tar.gz
+wget https://github.com/ZhangJiupeng/AgentX/releases/download/v1.3.0/agentx-server-1.3.0.tar.gz
 ```
 or
 ```
-wget https://zhangjiupeng.com/agentx/agentx-server-1.2-beta.tar.gz
+wget https://zhangjiupeng.com/agentx/agentx-server-1.3.0.tar.gz
 ```
 
 ### ② Configure and Run
