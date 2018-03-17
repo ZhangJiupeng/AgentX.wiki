@@ -23,5 +23,7 @@ These following articles have helped me a lot：
 
 [关于GFW是如何封翻墙服务器的猜想](http://fqrouter.tumblr.com/post/45969604783/%E5%85%B3%E4%BA%8Egfw%E6%98%AF%E5%A6%82%E4%BD%95%E5%B0%81%E7%BF%BB%E5%A2%99%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E7%8C%9C%E6%83%B3)
 
+[GFW的前世今生](https://chinadigitaltimes.net/space/%E9%98%85%E5%90%8E%E5%8D%B3%E7%84%9A%EF%BC%9AGFW%E7%9A%84%E5%89%8D%E4%B8%96%E4%BB%8A%E7%94%9F%EF%BC%8C%E4%B8%80%E9%83%A8GFW%E4%B9%8B%E7%88%B6%E6%96%B9%E6%BB%A8%E5%85%B4%E7%9A%84%E5%8F%91%E5%AE%B6%E5%8F%B2)
+
 ### 未完待续
 To be continued.
