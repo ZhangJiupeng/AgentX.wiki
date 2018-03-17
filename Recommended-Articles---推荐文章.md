@@ -25,5 +25,7 @@ These following articles have helped me a lot：
 
 [GFW的前世今生](https://chinadigitaltimes.net/space/%E9%98%85%E5%90%8E%E5%8D%B3%E7%84%9A%EF%BC%9AGFW%E7%9A%84%E5%89%8D%E4%B8%96%E4%BB%8A%E7%94%9F%EF%BC%8C%E4%B8%80%E9%83%A8GFW%E4%B9%8B%E7%88%B6%E6%96%B9%E6%BB%A8%E5%85%B4%E7%9A%84%E5%8F%91%E5%AE%B6%E5%8F%B2)
 
+[2004-高速网络环境下IDS的结构研究](http://icir.org/christian/outback/fang.pdf)
+
 ### 未完待续
 To be continued.
