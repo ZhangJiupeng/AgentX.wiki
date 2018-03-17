@@ -1,4 +1,4 @@
-###以下文章对我了解GFW给了许多帮助，在此分享给大家：
+### 以下文章对我了解GFW给了许多帮助，在此分享给大家：
 These following articles have helped me a lot：
 
 [My Experience With the Great Firewall of China](http://blog.zorinaq.com/my-experience-with-the-great-firewall-of-china/)
@@ -13,8 +13,7 @@ These following articles have helped me a lot：
 
 [GFW钓鱼计划](http://gfwrev.blogspot.jp/2009/11/gfw.html)
 
-[gfw-封锁方式以及翻墙手段汇总](http://chinadigitaltimes.net/chinese/2016/02/gfw-
-%E5%B0%81%E9%94%81%E6%96%B9%E5%BC%8F%E4%BB%A5%E5%8F%8A%E7%BF%BB%E5%A2%99%E6%89%8B%E6%AE%B5%E6%B1%87%E6%80%BB/)
+[封锁方式及翻墙手段汇总](http://chinadigitaltimes.net/chinese/2016/02/gfw-%E5%B0%81%E9%94%81%E6%96%B9%E5%BC%8F%E4%BB%A5%E5%8F%8A%E7%BF%BB%E5%A2%99%E6%89%8B%E6%AE%B5%E6%B1%87%E6%80%BB/)
 
 [“西厢计划”原理小解](http://blog.youxu.info/2010/03/14/west-chamber/)
 
@@ -22,5 +21,7 @@ These following articles have helped me a lot：
 
 [为什么不应该用 SSL 翻墙](https://gist.github.com/clowwindy/5947691)
 
-###未完待续
+[关于GFW是如何封翻墙服务器的猜想](http://fqrouter.tumblr.com/post/45969604783/%E5%85%B3%E4%BA%8Egfw%E6%98%AF%E5%A6%82%E4%BD%95%E5%B0%81%E7%BF%BB%E5%A2%99%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E7%8C%9C%E6%83%B3)
+
+### 未完待续
 To be continued.
